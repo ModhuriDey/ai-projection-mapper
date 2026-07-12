@@ -1,16 +1,20 @@
-Connect Mobile to projector 
+Phone Camera
       │
       ▼
-Mobile App
+Object Detection
       │
       ▼
-Camera
+Segmentation
       │
       ▼
-AI Object Detection
+Perspective Mapping
       │
       ▼
-Projection Mapping Engine
+Projection Renderer
       │
       ▼
-Projector Output
+Projector
+
+              ▲
+              │
+      Real-Time Tracking
