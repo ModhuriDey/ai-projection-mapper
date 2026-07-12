@@ -37,3 +37,12 @@
 - [ ] AI-generated designs
 - [ ] Mobile controller
 - [ ] Multi-projector support
+
+
+
+
+Prototype 1: Four-point mapping (proof that the rendering and projection pipeline works)
+Prototype 1.5: Unlimited polygon mapping
+Prototype 2: Camera integration
+Prototype 3: AI object segmentation
+Prototype 4: Real-time tracking and self-correction
