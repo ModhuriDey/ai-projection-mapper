@@ -41,3 +41,20 @@ Project
 Automatic Mapping
         ↓
 Done
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+Mode 3 - Design Mode
+
+Create or generate new designs.
+Browse templates.
+
+Use AI prompts like:
+
+"Black marble"
+"Cherry blossom"
+"Christmas lights"
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+This way, your app isn't just a projection-mapping tool—it also becomes an AR visualization app.
